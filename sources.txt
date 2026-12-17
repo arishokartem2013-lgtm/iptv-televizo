@@ -1,12 +1,14 @@
-# SMOLNP — российские источники
-https://raw.githubusercontent.com/smolnp/IPTVru/refs/heads/gh-pages/IPTVru.m3u
-https://smolnp.github.io/IPTVru//IPTVstable.m3u8
+# Свежие российские федеральные и региональные
+https://raw.githubusercontent.com/DenisMF/iptv/main/iptvrch.m3u
 
-# IPTV-ORG — русскоязычные каналы и Россия
+# SMOLNP
+https://smolnp.github.io/IPTVru/IPTVstable.m3u8
+
+# IPTV-ORG
 https://iptv-org.github.io/iptv/languages/rus.m3u
 https://iptv-org.github.io/iptv/countries/ru.m3u
 
-# Тематические категории — только российские каналы
+# Тематические, только российские
 https://iptv-org.github.io/iptv/categories/movies.m3u | ru
 https://iptv-org.github.io/iptv/categories/music.m3u | ru
 https://iptv-org.github.io/iptv/categories/animation.m3u | ru
