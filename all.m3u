@@ -64,7 +64,7 @@ https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=9u
 #EXTINF:-1 group-title="Федеральные" tvg-id="78kanal" tvg-logo="https://pic.rtbcdn.ru/video/9b/34/9b34b6c83859a0c55a8444c7181d0bc7.jpg?width=200",Канал 78
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=slJWrfxruVHrIKof4OolRA&e=2096159003&scheme=https
-#EXTINF:-1 group-title="Федеральные" tvg-id="che" tvg-logo="https://pic.rtbcdn.ru/video/2026-02-16/ee/70/ee7072db0a94c2016da77b850b47516e.jpg?width=200",ЧЕ
+#EXTINF:-1 group-title="Федеральные" tvg-id="che" tvg-logo="https://pic.rtbcdn.ru/video/2026-02-16/ee/70/ee7072db0a94c2016da77b850b47516e.jpg?width=200",Че!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=GB54eiSTVJ9z_A0J30QBHQ&e=2096631228&scheme=https
 #EXTINF:-1 group-title="Федеральные" tvg-id="rossia1" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-14/d7/e9/d7e9c01ffa07f4dbdade91c7a8743a23.jpg?width=200",Россия 1
@@ -82,7 +82,7 @@ https://bl.rutube.ru/livestream/c9b87c0b00cfff9b37f95b9c8e4eed42/index.m3u8?s=V6
 #EXTINF:-1 group-title="Федеральные" tvg-id="chavash-en" channelId="689" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ch4dgsbmhk079s3jp860.png",Чаваш ЕН
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_NATIONALTV/variant.m3u8?version=2
-#EXTINF:-1 group-title="Федеральные" tvg-id="no_epg" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/cq5q1vrir4sqiatbghsg.png" channelId="211" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Всё ТВ HD
+#EXTINF:-1 group-title="Федеральные" tvg-id="no_epg" channelId="211" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/cq5q1vrir4sqiatbghsg.png",Всё ТВ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
 #EXTINF:-1 group-title="Федеральные" tvg-id="tnt" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-10/65/9e/659ec429122b04b1b4a4e16c08d6fb4e.jpg?width=200",ТНТ
@@ -289,21 +289,27 @@ https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=PB
 #EXTINF:-1 group-title="Федеральные" tvg-id="no_epg_cinema" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-27/ab/a8/aba83009d445d9c644397565711d56a9.jpg?width=200",Дорамач
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/566a7c0d905a03713f73bbb1da10a727/index.m3u8?s=PHmf055VruDFAMY3di59jA&e=2096197044&scheme=https
-#EXTINF:-1 group-title="Федеральные" tvg-id="fashion-tv",Fashion TV
+#EXTINF:-1 group-title="Федеральные" tvg-id="fashion-tv" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ch4do53mhk079s3jqbh0.png",Fashion TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
-#EXTINF:-1 group-title="Федеральные" tvg-id="doverie" channelId="395" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Москва. Доверие
+#EXTINF:-1 group-title="Федеральные" tvg-id="klukva" tvg-logo="https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png",Клюква ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
+https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="doverie" channelId="395" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/user/2026-01-12/10/29/10299cbc7ebe8054fc4eb63ef79b86b4.jpg",Москва. Доверие
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="nasha-tema" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/channel_logos/logo_5b6c52e8b2de77ea87e3fc74.png?width=170&height=96&quality=93",Наша тема
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
+https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные" tvg-id="ntv-svoja-igra" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/svoya_igra_llive.jpg",НТВ Своя игра
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://cdn-dvr.ntv.ru/svoya_igra/rewind-3600.m3u8
 #EXTINF:-1 group-title="Федеральные" tvg-id="no_epg" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/ti_super_llive.jpg",НТВ Ты супер!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://cdn-dvr.ntv.ru/Super/rewind-3600.m3u8
-#EXTINF:-1 group-title="Федеральные" tvg-id="teotv" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТЕО-ТВ HD
+#EXTINF:-1 group-title="Федеральные" tvg-id="ruskorabl" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-16/cb/75/cb75406e72b025341091f12ff51e8bff.jpg?width=200",Плюс минус 16
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
-http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/variant.m3u8
+https://media.16pm.ru/live/index.m3u8
 #EXTINF:-1 group-title="Федеральные" tvg-id="smotrim-100-k-odnomu" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/156/264/01.jpg",Смотрим 100% К одному
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://stream.smotrim.ru/hls3/fasttv08/playlist.m3u8?entity=channel&id=988&sign=0c3243bc91d0b7cd23688d61c7a98d08
@@ -316,6 +322,9 @@ https://stream.smotrim.ru/hls3/fasttv06/playlist.m3u8?entity=channel&id=395&sign
 #EXTINF:-1 group-title="Федеральные" tvg-id="smotrim-100-prazdnik" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/901/595/7.png",Смотрим 100% Праздник
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://stream.smotrim.ru/hls3/fasttv04/playlist.m3u8?entity=channel&id=399&sign=8e6c4c2402fda78775905b18525359fa
+#EXTINF:-1 group-title="Федеральные" tvg-id="teotv" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/user/2026-09-03/90/93/9093fc2441baa886f2dfecef129480e9.jpg?width=200",ТЕО-ТВ HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
+http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/variant.m3u8
 #EXTINF:-1 tvg-id="2x2.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png" group-title="Федеральные",2x2 (576p)
 http://176.118.197.101/2x2/index.m3u8
 #EXTINF:-1 tvg-id="6TVGorlovka.ru@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/TV_6_HD_%E2%80%93_logo.png" group-title="Федеральные",6 TV Gorlovka (720p) [Geo-blocked]
@@ -785,7 +794,7 @@ http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OMSKTV/variant.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="tolk" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/3b/3f/3b3f3582412a7df41b5fbf595a9b31f0.jpg?width=200",ТОЛК (Барнаул)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_BUL_TOLK/variant.m3u8
-#EXTINF:-1 group-title="Новости" tvg-id="no_epg_news" tvg-logo="https://pic.rtbcdn.ru/video/13/7a/137a45eae1a2345ebe4e08ea452df4f0.jpg?width=200" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Импульс Севера
+#EXTINF:-1 group-title="Новости" tvg-id="no_epg_news" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/13/7a/137a45eae1a2345ebe4e08ea452df4f0.jpg?width=200",Импульс Севера
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R02_IMPULS_NBK/variant.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="no_epg_news" tvg-logo="https://pic.rtbcdn.ru/video/cc/6b/cc6b0d0c3499421eea3a2540b5d87ed0.jpg?width=200",БТВ
@@ -842,7 +851,7 @@ https://bl.rutube.ru/livestream/ca70d39eba2e8771358bbcb4bfbad860/index.m3u8?s=2V
 #EXTINF:-1 group-title="Новости" tvg-id="izvestia" tvg-logo="https://pic.rtbcdn.ru/video/2026-02-16/48/78/48785ecbf870c73f9854a6e3d2625f53.jpg?width=200",Известия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/3c47861a8b4b51639e41be092053b966/index.m3u8?s=TEHbVixoB6Ye0zNbA032pA&e=2096194729&scheme=https
-#EXTINF:-1 group-title="Новости" tvg-id="rossia1" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия 1
+#EXTINF:-1 group-title="Новости" tvg-id="rossia1" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/d21hlj0mifec0fdjhp60.png",Россия 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="rossia1" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-14/d7/e9/d7e9c01ffa07f4dbdade91c7a8743a23.jpg?width=200",Россия 1 HD
@@ -857,7 +866,7 @@ https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="solovjinypomiot" tvg-logo="https://pic.rtbcdn.ru/video/30/13/3013f4e56c3e91c55be5de3927d25e3f.jpg?width=200",Соловьёв LIVE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37
-#EXTINF:-1 group-title="Новости" tvg-id="dumatv",Дума ТВ
+#EXTINF:-1 group-title="Новости" tvg-id="dumatv" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/dc3b8lomifeaa915g5tg.png",Дума ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://dumatv.iptv2022.com/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="rbk" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/chiuidbir4ssk120gl8g.png",РБК
@@ -866,7 +875,7 @@ https://online-video.rbc.ru/online/rbctv.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="rbk" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/chiuidbir4ssk120gl8g.png",РБК HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://online-video.rbc.ru/online/rbctvhd.m3u8
-#EXTINF:-1 group-title="Новости" tvg-id="no_epg_news",ТАСС
+#EXTINF:-1 group-title="Новости" tvg-id="no_epg_news" tvg-logo="https://sun9-81.vkuserphoto.ru/s/v1/ig2/84FbW0Egc-U_IVO4g718N_ZVuxo2lgc7B4iqsuA0X0VsVfImtWTVSb04XVgOFkjk2o04MQCik5QCjHVRvhUagCtKe_zq8A.jpg?as=512x512%2C32x32%2C48x48%2C72x72%2C108x108%2C160x160%2C240x240%2C360x360%2C480x480&crop=0%2C0%2C512%2C512&quality=95&cs=110x110",ТАСС
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 #EXTINF:-1 group-title="Новости" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/901/592/7.png",Честный детектив
@@ -1184,8 +1193,8 @@ https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
 https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa@SD" tvg-logo="https://i.imgur.com/nJmi6G6.png" group-title="Новости",Al Jazeera Mubasher Broadcast 2 (1080p)
 https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
-#EXTINF:-1 tvg-id="AlMamlakaTV.jo@SD" tvg-logo="https://i.imgur.com/UeTseMV.png" group-title="Новости",Al Mamlaka TV (720p)
-http://edge01.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
+#EXTINF:-1 tvg-id="AlMamlakaTV.jo@SD" tvg-logo="https://i.imgur.com/UeTseMV.png" group-title="Новости",Al Mamlaka TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
 #EXTINF:-1 tvg-id="AlMasarTV.ly@SD" tvg-logo="https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU" group-title="Новости",Al Masar TV (576p)
 https://starmenajo.com/hls/almasar/index.m3u8
 #EXTINF:-1 tvg-id="AlMashhad.ae@SD" tvg-logo="https://i.imgur.com/6G6fxs5.png" group-title="Новости",Al Mashhad (1080p)
@@ -1199,7 +1208,7 @@ https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlNajahNews.ps@SD" tvg-logo="https://i.imgur.com/c2bwn4G.png" group-title="Новости",Al Najah News (720p)
 https://streaming.najah.edu:8443/hls/AlNajah.m3u8
 #EXTINF:-1 tvg-id="AlQaheraNews.eg@SD" tvg-logo="https://i.imgur.com/37t7yfO.png" group-title="Новости",Al Qahera News (1080p)
-http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
 #EXTINF:-1 tvg-id="AlSafwa.ae@SD" tvg-logo="https://i.imgur.com/bMk4O5E.png" group-title="Новости",Al Safwa (540p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
 #EXTINF:-1 tvg-id="AlSharqiyaNews.iq@SD" tvg-logo="https://i.imgur.com/PeAcXB9.png" group-title="Новости",Al Sharqiya News (1080p)
@@ -1600,8 +1609,8 @@ https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us@LatinAmerica" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png" group-title="Новости",CNN International Latin America (1080p)
 http://168.228.44.241:9997/play/a073/index.m3u8
-#EXTINF:-1 tvg-id="CNNInternational.us@MENA" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png" group-title="Новости",CNN International MENA (576p)
-http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
+#EXTINF:-1 tvg-id="CNNInternational.us@MENA" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png" group-title="Новости",CNN International MENA (1080p)
+http://edge02.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us@NorthAmerica" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png" group-title="Новости",CNN International North America (1080p)
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
 #EXTINF:-1 tvg-id="CNNNews18.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png?lock=720x540" group-title="Новости",CNN News 18 (1080p)
@@ -1691,6 +1700,8 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Новости",E! Latin America (1080p)
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="ELatinAmerica.us@Andes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Новости",E! Latin America Andes (720p)
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Новости",E! Latin America Colombia (1080p)
 http://38.134.250.110:8000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="Новости",E! Latin America Mexico (720p)
@@ -1707,7 +1718,7 @@ http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 tvg-id="EBCNews.tw@SD" tvg-logo="https://i.imgur.com/QFZs80p.png" group-title="Новости",EBC News (1080p) [Not 24/7]
 http://seb.sason.top/sc/dsxw_fhd.m3u8
 #EXTINF:-1 tvg-id="EchoroukNews.dz@SD" tvg-logo="https://i.imgur.com/TNtjYcw.png" group-title="Новости",Echorouk News (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 #EXTINF:-1 tvg-id="EcotelTV.ec@SD" tvg-logo="https://i.imgur.com/pVlZUSV.png" group-title="Новости",Ecotel TV (720p)
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 #EXTINF:-1 tvg-id="EgnatiaTV.gr@SD" tvg-logo="https://i.imgur.com/zuyYIca.png" group-title="Новости",Egnatia TV (576p)
@@ -1733,7 +1744,7 @@ https://redirector.dps.live/hls/pinguinotv/playlist.m3u8
 #EXTINF:-1 tvg-id="ElyssaTV.tn@HD" tvg-logo="https://tv.elyssatv.com/logo.png" group-title="Новости",Elyssa TV (1080p)
 https://tv.elyssatv.com/live/master.m3u8
 #EXTINF:-1 tvg-id="EnnaharTV.dz@SD" tvg-logo="https://i.imgur.com/C0TCA1s.png" group-title="Новости",Ennahar TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 #EXTINF:-1 tvg-id="EntertainmentTonight.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Entertainment_Tonight_2021.svg/960px-Entertainment_Tonight_2021.svg.png" group-title="Новости",Entertainment Tonight (1080p)
 https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
 #EXTINF:-1 tvg-id="ERTNews.gr@HD" tvg-logo="https://i.imgur.com/HXbsPfB.png" group-title="Новости",ERT News HD (1080p)
@@ -1795,9 +1806,9 @@ http://190.93.224.42/EXITOSA/index.m3u8
 #EXTINF:-1 tvg-id="ExpressenTV.se@SD" tvg-logo="https://i.imgur.com/ai0BIci.png" group-title="Новости",Expressen TV (1080p)
 https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
 #EXTINF:-1 tvg-id="ExtraLive.eg@SD" tvg-logo="https://i.imgur.com/Cv2O0Cj.png" group-title="Новости",Extra Live (1080p)
-http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
 #EXTINF:-1 tvg-id="ExtraNews.eg@SD" tvg-logo="https://i.imgur.com/9HREF7o.png" group-title="Новости",Extra News (1080p)
-http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
 #EXTINF:-1 tvg-id="FilinfoTV.bf@SD" tvg-logo="https://i.imgur.com/KG93Tvn.png" group-title="Новости",Filinfo TV (720p)
 https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="FinansTurkTV.tr@SD" tvg-logo="https://i.ibb.co/wBwmB1T/iY0osc7.png" group-title="Новости",Finans Turk TV (720p)
@@ -2973,7 +2984,7 @@ https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Turno.cl@SD" tvg-logo="https://i.imgur.com/XuSeHBt.png" group-title="Новости",Turno (720p)
 https://redirector.dps.live/hls/turno/playlist.m3u8
 #EXTINF:-1 tvg-id="TV3.dz@SD" tvg-logo="https://i.imgur.com/EQTGCbm.png" group-title="Новости",TV3 (Algeria) (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 #EXTINF:-1 tvg-id="TV5Kannada.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s144024_ld_h15_aa.png?lock=720x540" group-title="Новости",TV5 Kannada (576p)
 https://mumt07.tangotv.in/zHjX9OFlTV5KANNADA/index.m3u8
 #EXTINF:-1 tvg-id="TV5MondeInfo.fr@SD" tvg-logo="https://i.imgur.com/AJx5Fy2.png" group-title="Новости",TV5Monde Info (1080p)
@@ -3831,8 +3842,8 @@ http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
 http://46.149.191.219:9106/play/a01g
 #EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Slovakia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png" group-title="Кино и сериалы",Canal+ Action Europe Slovakia (720p)
 http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" tvg-logo="https://i.imgur.com/RPZFpcH.png" group-title="Кино и сериалы",Canal+ Box Office (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" tvg-logo="https://i.imgur.com/RPZFpcH.png" group-title="Кино и сериалы",Canal+ Box Office (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@SD" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="Кино и сериалы",CCTV-6 [Geo-blocked]
 https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@HD" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="Кино и сериалы",CCTV-6 HD (1080p)
@@ -3908,9 +3919,9 @@ https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
 #EXTINF:-1 tvg-id="CinePlusClassic.fr@SD" tvg-logo="https://i.imgur.com/y2zeLS3.jpeg" group-title="Кино и сериалы",Cine+ Classic (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
 #EXTINF:-1 tvg-id="CinePlusEmotion.fr@SD" tvg-logo="https://i.imgur.com/upYjPvc.jpeg" group-title="Кино и сериалы",Cine+ Emotion (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
-#EXTINF:-1 tvg-id="CinePlusFrisson.fr@SD" tvg-logo="https://i.imgur.com/MwFtbnR.jpeg" group-title="Кино и сериалы",Cine+ Frisson (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+#EXTINF:-1 tvg-id="CinePlusFrisson.fr@SD" tvg-logo="https://i.imgur.com/MwFtbnR.jpeg" group-title="Кино и сериалы",Cine+ Frisson (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 #EXTINF:-1 tvg-id="CineAr.ar@SD" tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="Кино и сериалы",Cine.Ar (1080p)
 http://200.50.155.180:8010/play/a0h12/index.m3u8
 #EXTINF:-1 tvg-id="cinebox.bg@SD" tvg-logo="" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Кино и сериалы",cine.box
@@ -3931,7 +3942,7 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 #EXTINF:-1 tvg-id="Cinema.mn@SD" tvg-logo="https://www.mongolsat.mn/assets/img/channel/914.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Кино и сериалы",Cinema (Mongolia) (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/CinemaTV/DASH-FTA/CinemaTV.mpd
-#EXTINF:-1 tvg-id="CinemaOne.ph@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Cinema_One_2013_logo.svg/960px-Cinema_One_2013_logo.svg.png" group-title="Кино и сериалы",Cinema One (720p)
+#EXTINF:-1 tvg-id="CinemaOneGlobal.ph@SD" tvg-logo="https://i.imgur.com/zN8mfDR.png" group-title="Кино и сериалы",Cinema One Global (720p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
 #EXTINF:-1 tvg-id="CineMaraton.ro@SD" tvg-logo="https://i.imgur.com/BY8UZa0.png" group-title="Кино и сериалы",CineMaraton (480p)
 https://live.colatvromania.com/cinemaraton/manifest
@@ -4942,13 +4953,13 @@ http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8
 #EXTINF:-1 tvg-id="TCM.es@SD" tvg-logo="https://i.imgur.com/juCNJxd.png" group-title="Кино и сериалы",TCM (Spain) (1080p)
 http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
 #EXTINF:-1 tvg-id="TCM.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Кино и сериалы",TCM (United States) (720p)
-http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
 #EXTINF:-1 tvg-id="TCM.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Кино и сериалы",TCM (United States) West (720p) [Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-id="TCMCinema.fr@SD" tvg-logo="https://i.imgur.com/fT4XxM6.png" group-title="Кино и сериалы",TCM Cinema (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#EXTINF:-1 tvg-id="TCMCinema.fr@SD" tvg-logo="https://i.imgur.com/fT4XxM6.png" group-title="Кино и сериалы",TCM Cinema (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 #EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" group-title="Кино и сериалы",TCM Middle East (1080p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
 #EXTINF:-1 tvg-id="TelecineAction.br@SD" tvg-logo="https://i.imgur.com/BHYWG0h.png" group-title="Кино и сериалы",Telecine Action (1080p)
 http://46.151.196.223:14326
 #EXTINF:-1 tvg-id="TelecineCult.br@SD" tvg-logo="https://i.imgur.com/6GuHXnr.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Кино и сериалы",Telecine Cult
@@ -5137,7 +5148,7 @@ https://bl.rutube.ru/livestream/362d68a2d5d5b48dbf23522573e64d57/index.m3u8?s=_G
 https://tv.cdn.xsg.ge/gpb-2tv/playlist.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="fightbox-hd",FightBox HD
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
-#EXTINF:-1 group-title="Спорт" tvg-id="belarus5",Беларусь 5
+#EXTINF:-1 group-title="Спорт" tvg-id="belarus5" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/dbatu50mifebrbnh9f3g.png",Беларусь 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/playlist.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="voleybol" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ctbvjljir4sqiatd9l10.png",Волейбол
@@ -5161,7 +5172,7 @@ http://tv.ttk.mx:9111
 http://185.57.68.33/110/index.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="match-football3" tvg-logo="https://pic.rtbcdn.ru/video/2026-07-30/85/63/85631406783b4448bcab829649c2ba9a.jpg?width=200",Матч! Футбол 3 HD
 http://tv.ttk.mx:9116
-#EXTINF:-1 group-title="Спорт" tvg-id="start" tvg-logo="https://iptvx.one/picons/start.png",Старт
+#EXTINF:-1 group-title="Спорт" tvg-id="start" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ch4dkkbmhk079s3jppv0.png",Старт
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.webcaster.pro/media/playlist/api_free_fd14ed34164a52d1090e4cb9db93683f/4_79276517/480p/d33bbf3e6ac7c41524eae5d1c3d9258d/4873167902.m3u8?live=15&ref=https://tvstart.ru/channels/tv-start/
 #EXTINF:-1 group-title="Спорт" tvg-id="start-basket" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/d3iuv3omifeeujk3fk60.png",Старт Баскет
@@ -5173,9 +5184,12 @@ https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd
 #EXTINF:-1 group-title="Спорт" tvg-id="start-triumf" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ch4dmgbmhk079s3jq2e0.png",Старт Триумф HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd/33_85479982/1080p/4eaec8986e2012fb936478856fbf3b4b/4818731006.m3u8
-#EXTINF:-1 group-title="Спорт" tvg-id="sportivny",ТВ Спорт
+#EXTINF:-1 group-title="Спорт" tvg-id="sportivny" tvg-logo="https://static.okko.tv/images/v4/98d09ee0-95e2-45d3-880a-0a00b0c08312?width=200",ТВ Спорт
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://live-3.otcnet.ru/sportivny/index.m3u8
+#EXTINF:-1 group-title="Спорт" tvg-id="football-ru" tvg-logo="https://s3.dfs.ivi.ru/f3d320408efc5ab66630b9ffc6c6cf2b/files_tv_channel_thumb/c8fc8f5fb1d121a4bf357d546d10c28b.jpg",Футбол
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
+https://xusjyfnxpsk.a.trbcdn.net/livemaster/2x3s2_live-jeoolhrj61r.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" tvg-logo="https://i.imgur.com/BKaEtqL.png" group-title="Спорт",Astrahan.Ru Sport (720p)
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #EXTINF:-1 tvg-id="Belarus5.by@SD" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="Спорт",Belarus-5 (1080p) [Not 24/7]
@@ -5230,70 +5244,73 @@ https://autopilot.catcast.tv/content/37909/index.m3u8
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #EXTINF:-1 tvg-id="USANetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Спорт",USA Network (720p)
 http://200.32.231.178/USA_NETWORK/index.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="muztv" tvg-logo="https://pic.rtbcdn.ru/video/fa/54/fa548936c1ce92980af6a4960c2a68ca.jpg?width=85",МУЗ-ТВ
+#EXTINF:-1 group-title="Музыка" tvg-id="muztv" tvg-logo="https://pic.rtbcdn.ru/video/fa/54/fa548936c1ce92980af6a4960c2a68ca.jpg?width=200",МУЗ-ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=ysSw3T9Wd-Y-YgKtyQkRaw&e=2096216797&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="fon-music" tvg-logo="https://pic.rtbcdn.ru/video/6f/a6/6fa65c6c8f93494b9ac2b2278ef2bd2e.jpg?width=85",FON MUSIC
+#EXTINF:-1 group-title="Музыка" tvg-id="fon-music" tvg-logo="https://pic.rtbcdn.ru/video/6f/a6/6fa65c6c8f93494b9ac2b2278ef2bd2e.jpg?width=200",FON music
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=7VBd2ZfqQhRasJXZ1N8msw&e=2096217299&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="viva-rus" tvg-logo="https://pic.rtbcdn.ru/video/88/81/8881c50ade6c39c0bc1e16ffb24af011.jpg?width=85",VIVA Russia HD
+#EXTINF:-1 group-title="Музыка" tvg-id="viva-rus" tvg-logo="https://pic.rtbcdn.ru/video/88/81/8881c50ade6c39c0bc1e16ffb24af011.jpg?width=200",VIVA Russia HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=A6GpYZXtPlt8clpk_Ucm7w&e=2096217326&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="muzykamodatv" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-30/d7/1e/d71e85006d7aea0d1fd5c90e302dea5c.jpg?width=85",Музыка Мода ТВ
+#EXTINF:-1 group-title="Музыка" tvg-id="muzykamodatv" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-30/d7/1e/d71e85006d7aea0d1fd5c90e302dea5c.jpg?width=200",Музыка Мода ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=ElKFcGekTXaegKbaZ0U0WA&e=2096219326&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="zhar-ptica" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-07/67/63/676300c1303a0fc47984fea36ac14c89.jpg?width=85",Жар-Птица
+#EXTINF:-1 group-title="Музыка" tvg-id="zhar-ptica" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-07/67/63/676300c1303a0fc47984fea36ac14c89.jpg?width=200",Жар-Птица
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=lAcsRWbMGvRVRQwngW6WXw&e=2096219349&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="now-rock" tvg-logo="https://pic.rtbcdn.ru/video/2024-09-27/59/74/5974e84cc20c8905ab92dce29edf6c5a.jpg?width=85",NOW Rock
+#EXTINF:-1 group-title="Музыка" tvg-id="now-rock" tvg-logo="https://pic.rtbcdn.ru/video/2024-09-27/59/74/5974e84cc20c8905ab92dce29edf6c5a.jpg?width=200",NOW Rock
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/047ba54d846ee185b4209a797a2ae138/index.m3u8?s=P40KkyGyqRNCB9JVz2SF9w&e=2096159009&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="muzsoyuz" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-30/f2/d9/f2d97e301080c1215953f2b571b877e3.jpg?width=85",МузСоюз
+#EXTINF:-1 group-title="Музыка" tvg-id="muzsoyuz" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-30/f2/d9/f2d97e301080c1215953f2b571b877e3.jpg?width=200",МузСоюз
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/d1dff14680d4c84e27908983375f7e89/index.m3u8?s=6jm1Rcr8A0vxSdO_8fqYVw&e=2096219394&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-29/72/65/726520b479e01f589edb6ebd5e019963.jpg?width=85",ActivaTV
+#EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="https://pic.rtbcdn.ru/video/2024-11-29/72/65/726520b479e01f589edb6ebd5e019963.jpg?width=200",ActivaTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/8e9da41366fcb497aaeade579f0d715f/index.m3u8?s=k3qIw3evag9IryzB-D1j5Q&e=2096159032&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="vostok-tv" tvg-logo="https://pic.rtbcdn.ru/video/2025-01-11/35/a9/35a9a7b1baad59064129c392db02554e.jpg?width=85",Восток ТВ
+#EXTINF:-1 group-title="Музыка" tvg-id="vostok-tv" tvg-logo="https://pic.rtbcdn.ru/video/2025-01-11/35/a9/35a9a7b1baad59064129c392db02554e.jpg?width=200",Восток ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/69c54c756c1d5e789c489398a8725835/index.m3u8?s=TzDSC2k0Fgy3jwyj52Tk9w&e=2096159031&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="ru-tv" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-28/2b/d5/2bd5f0df35648303cafc6a2da6f62c12.jpg?width=85",RU.TV
+#EXTINF:-1 group-title="Музыка" tvg-id="ru-tv" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-28/2b/d5/2bd5f0df35648303cafc6a2da6f62c12.jpg?width=200",RU.TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=O3gTrNHmT0GYUo_vsU4vOQ&e=2096217622&scheme=https
 #EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-25/3d/b3/3db36fb9a1d796bc13f72105222b988a.jpg?width=200",Музач
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/e7e04192431a24a750fd8704fa221461/index.m3u8?s=GC-WbcJXWdaRWjlnG_sD9g&e=2096218297&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="mixm-tv" tvg-logo="",MIXM
+#EXTINF:-1 group-title="Музыка" tvg-id="mixm-tv" tvg-logo="https://smotret-online.tv/images/mixm-tv.png",MIXM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/88eba514854a55d87a4b66b66b1977e7/index.m3u8?s=8NxPwi13nb4ePupM2cnt9Q&e=2096300656&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="",Илли ТВ
+#EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="https://www.cableman.ru/sites/default/files/illi.png",Илли ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/eda2da42eea89951e4135141a30915f7/index.m3u8?s=SzNqUPxEFk9jj3Wy74C-6g&e=2096300730&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="deluxe-dance-de" tvg-logo="",Deluxe Dance
+#EXTINF:-1 group-title="Музыка" tvg-id="deluxe-dance-de" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ch4djibmhk079s3jpkng.png",Deluxe Dance
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/47fdffd6ab82bbab0a19039d7018839f/index.m3u8?s=5iVKech65NpuxgeUevT0Hg&e=2068506968&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="",Kronehit TV
+#EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="https://smotret.tv/images/kronehit-tv.webp",Kronehit TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/bc1b811349f526188c839d377913e16a/index.m3u8?s=1F6im2OfUDJbpfMQb580ng&e=2096112175&scheme=https
-#EXTINF:-1 group-title="Музыка" tvg-id="mezzo" tvg-logo="",Mezzo
+#EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-26/32/b2/32b2cc6484bb0e9dcd61ab154296b4a0.jpg?width=200",FON TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
+https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
+#EXTINF:-1 group-title="Музыка" tvg-id="mezzo" tvg-logo="https://www.cableman.ru/sites/default/files/001a_mezzo_logo_noir_0_1.jpg",Mezzo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://live-3.otcnet.ru/Mezzo/index.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="maydan" tvg-logo="",Майдан
+#EXTINF:-1 group-title="Музыка" tvg-id="maydan" tvg-logo="https://pic.rtbcdn.ru/user/2025-12-15/63/12/63126845e7faa91037d143908b6026c7.jpg?width=200",Майдан
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="matur-tv" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="",Матур ТВ
+#EXTINF:-1 group-title="Музыка" tvg-id="matur-tv" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://avatars.mds.yandex.net/i?id=2a0000017a088a4dc97e1e3bafdb90e35550-3609173-images-thumbs&n=13&n=13&w=345&h=230",Матур ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://s45177.cdn.ngenix.net/hls/CH_R02_MATURTV/variant.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="radio-strana-fm-tv" tvg-logo="",Страна ФМ
+#EXTINF:-1 group-title="Музыка" tvg-id="radio-strana-fm-tv" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/thumb/d/d8/Логотип_радиостанции_Страна_FM.png/299px-Логотип_радиостанции_Страна_FM.png",Страна ФМ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="shanson-tv" tvg-logo="",Шансон-TB
+#EXTINF:-1 group-title="Музыка" tvg-id="shanson-tv" tvg-logo="https://pic.rtbcdn.ru/user/bc/b3/bcb3ca796e4c117f6be32aa27cd0b98d.jpg?width=200",Шансон-TB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://hls-shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="https://i.postimg.cc/MHNdgRXj/photo-2024-01-14-15-42-03.jpg",CHD-TV Rock
+#EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="https://avatars.mds.yandex.net/i?id=35248ffcd19091c529ff2033c07ad903_sr-13618325-images-thumbs&n=13&n=13&w=345&h=230",CHD-TV Rock
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://194.26.229.213/chdtv_rock/index.m3u8
-#EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="https://i.postimg.cc/3rkRjpjC/photo-2024-01-14-15-41-50.jpg",CHD-TV RU Rock HD
+#EXTINF:-1 group-title="Музыка" tvg-id="no_epg_music" tvg-logo="https://smotret.tv/images/chd-tv-ru-rock.webp",CHD-TV RU Rock HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://194.26.229.213/chdtv_ru_rock/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="no_epg_radio" tvg-logo="https://pic.rtbcdn.ru/user/b3/33/b333f9d95f1aecc9c325fe888ea91e32.jpg",AMG Radio. Chilla FM
@@ -5518,6 +5535,9 @@ https://hls-01-rbc.hostingradio.ru/rbc-spb/playlist.m3u8?radiostatistica=storyRa
 #EXTINF:-1 group-title="Музыка" tvg-id="no_epg_radio" tvg-logo="https://avatars.mds.yandex.net/get-music-misc/49997/img.6a05a8df9dbba16c16219885/m200x200",Радио РБК. Нижний Новгород 107.4 FM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://hls-01-rbc.hostingradio.ru/rbc-nnovgorod/playlist.m3u8?radiostatistica=storyRadioRBCnewrbc
+#EXTINF:-1 group-title="Музыка" tvg-id="no_epg_radio" tvg-logo="https://avatars.mds.yandex.net/get-music-misc/70850/img.6a05a7419125a3736bf4fcd0/300x300",Радио Спутник
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
+https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="no_epg_radio" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/901/584/9.png",Смотрим. Вести FM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://stream.smotrim.ru/hls/vesti_fm/playlist.m3u8?entity=channel&id=199&sign=7a04ce47ac48dd9b7ee0a99025656417
@@ -5916,12 +5936,12 @@ https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=IPTVgh26
 https://fta.ektv.in/live/469/master.m3u8
 #EXTINF:-1 tvg-id="EpicMusic.in@Digital" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHOWBOX/images/LOGO_HD/image.png" group-title="Музыка",Epic Music Digital (1080p)
 https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
-#EXTINF:-1 tvg-id="EskaRockTV.pl@SD" tvg-logo="https://i.imgur.com/o0Fg19Q.png" group-title="Музыка",Eska Rock TV (1080p)
-http://46.149.222.219:18002/eskarocktv
-#EXTINF:-1 tvg-id="EskaTV.pl@SD" tvg-logo="https://i.imgur.com/N0eH0Cg.png" group-title="Музыка",Eska TV (1080p)
-http://46.149.222.219:18002/eskatvhd
+#EXTINF:-1 tvg-id="EskaRockTV.pl@SD" tvg-logo="https://i.imgur.com/o0Fg19Q.png" group-title="Музыка",Eska Rock TV (720p)
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8
+#EXTINF:-1 tvg-id="EskaTV.pl@SD" tvg-logo="https://i.imgur.com/N0eH0Cg.png" group-title="Музыка",Eska TV (720p)
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv/index.m3u8
 #EXTINF:-1 tvg-id="EskaTVExtra.pl@SD" tvg-logo="https://i.imgur.com/pZAFshQ.png" group-title="Музыка",Eska TV Extra (1080p)
-http://46.149.222.219:18002/eskatvextrahd
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv_extra/index.m3u8
 #EXTINF:-1 tvg-id="ETVBeats.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" group-title="Музыка",ETV Beats (1080p)
 https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 #EXTINF:-1 tvg-id="ETVMusic.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png" group-title="Музыка",ETV Music (1080p)
@@ -6018,8 +6038,8 @@ https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8
 https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8
 #EXTINF:-1 tvg-id="HopeChannelPROYECTOJA.cr@SD" tvg-logo="https://i.imgur.com/VDyf36C.png" group-title="Музыка",Hope Channel PROYECTO JA (360p)
 https://edge1-us-miami.picarto.tv/stream/hls/golive%2bXSTUDIOCODE/0_1/index.m3u8
-#EXTINF:-1 tvg-id="HTV.us@SD" tvg-logo="https://i.imgur.com/NlKFNHS.png" group-title="Музыка",HTV (720p)
-http://45.171.64.30:6060/play/a012/index.m3u8
+#EXTINF:-1 tvg-id="HTV.us@SD" tvg-logo="https://i.imgur.com/NlKFNHS.png" group-title="Музыка",HTV (1080p)
+http://190.121.140.222:8081/HTV/index.m3u8
 #EXTINF:-1 tvg-id="HypeRadioTV.cw@SD" tvg-logo="https://i.imgur.com/yYAW34T.png" group-title="Музыка",Hype Radio TV (1080p)
 https://stream.hyperadio.nl/tv/master.m3u8
 #EXTINF:-1 tvg-id="HypeVisualRadio.nl@SD" tvg-logo="https://cdn.onlineradiobox.com/img/fblogo/1/97371.v21.png" group-title="Музыка",Hype Visual Radio (1080p)
@@ -6203,8 +6223,8 @@ https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8
 #EXTINF:-1 tvg-id="MCMPop.fr@SD" tvg-logo="https://i.imgur.com/j31lBL7.png" group-title="Музыка",MCM Pop
 http://176.65.153.78:8201/play/a070/index.m3u8
-#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Музыка",MCM Top (France) (576p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Музыка",MCM Top (France) (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="MCN6MusicChannel.us@SD" tvg-logo="https://i.imgur.com/j6IiysJ.png" group-title="Музыка",MCN6 Music Channel (1080p) [Not 24/7]
 https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8
 #EXTINF:-1 tvg-id="MedMuzik.tr@SD" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="Музыка",Med Muzik (1080p)
@@ -7146,19 +7166,19 @@ https://acceso.radiosportstv.online:3022/stream/play.m3u8
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-id="ZweiMusicTelevision.de@SD" tvg-logo="https://i.imgur.com/RbdpCNf.png" group-title="Музыка",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 group-title="Детские" tvg-id="karusel" channelId="20" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Карусель
+#EXTINF:-1 group-title="Детские" tvg-id="karusel" channelId="20" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/cidggsbir4ssk120is4g.png",Карусель
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
-#EXTINF:-1 group-title="Детские" tvg-id="solnce" tvg-logo="https://pic.rtbcdn.ru/video/00/10/0010ae131e65cb5a06a89b751f92df47.jpg?width=85",Солнце
+#EXTINF:-1 group-title="Детские" tvg-id="solnce" tvg-logo="https://pic.rtbcdn.ru/video/00/10/0010ae131e65cb5a06a89b751f92df47.jpg?width=200",Солнце
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/2dba20a8405e57935827cb5721c2b759/index.m3u8?s=KDIhI1SZZgZEpXoI_xwrCw&e=2096216943&scheme=https
 #EXTINF:-1 group-title="Детские" tvg-id="no_epg_radio" tvg-logo="https://pic.rtbcdn.ru/video/ff/ae/ffae8e578d22efca1b88ddfbde2b77ec.jpg?width=200",Детское радио
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/bf296006751f4344e359b3b5dc70be25/index.m3u8?s=Cp585n3os5dceVqn7Eu3WA&e=2096217396&scheme=https
-#EXTINF:-1 group-title="Детские" tvg-id="smaylik-tv" tvg-logo="https://pic.rtbcdn.ru/video/e6/23/e623624aa39757060dca875f4febd9d0.jpg?width=85",Смайлик ТВ
+#EXTINF:-1 group-title="Детские" tvg-id="smaylik-tv" tvg-logo="https://pic.rtbcdn.ru/video/e6/23/e623624aa39757060dca875f4febd9d0.jpg?width=200",Смайлик ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=gVbCTTMdL0lu5a9kMOcLdQ&e=2096159004&scheme=https
-#EXTINF:-1 group-title="Детские" tvg-id="radost-moya" tvg-logo="https://pic.rtbcdn.ru/video/3a/3f/3a3fb9e313311b4e0d941dba6ac87f7a.jpg?width=85",Радость моя
+#EXTINF:-1 group-title="Детские" tvg-id="radost-moya" tvg-logo="https://pic.rtbcdn.ru/video/3a/3f/3a3fb9e313311b4e0d941dba6ac87f7a.jpg?width=200",Радость моя
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=048kL7l_KqMDSsr8QZS5_A&e=2096219114&scheme=https
 #EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/video/2024-12-17/06/62/06620a34cfbdfb6b0297340d2c2d5c13.jpg?width=200",Moonbug Kids TV
@@ -7170,10 +7190,10 @@ https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=uU
 #EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-24/7b/76/7b76859627f9cce825152c5f31054672.jpg?width=200",Мультимейшн
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=B9Df9A3aXvQQBRptaxTPiA&e=2096158990&scheme=https
-#EXTINF:-1 group-title="Детские" tvg-id="nickelodeon-ru" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-24/7b/76/7b76859627f9cce825152c5f31054672.jpg?width=85",Nickelodeon
+#EXTINF:-1 group-title="Детские" tvg-id="nickelodeon-ru" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-24/7b/76/7b76859627f9cce825152c5f31054672.jpg?width=200",Nickelodeon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/e902c1a059034a1537430b2aa5aedece/index.m3u8?s=qpUaNtmvnzm9mIwVVXg07A&e=2096300532&scheme=https
-#EXTINF:-1 group-title="Детские" tvg-id="cartoon-network" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/be/30/be30dccb3d48fb487ae9f753146abf4d.jpg?width=85",Cartoon Network
+#EXTINF:-1 group-title="Детские" tvg-id="cartoon-network" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/be/30/be30dccb3d48fb487ae9f753146abf4d.jpg?width=200",Cartoon Network
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=ly_Y_OFAfxypOrbpjc8Wiw&e=2096158997&scheme=https
 #EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-18/2b/54/2b542ef6e1b644244296338f14173661.jpg?width=200",Мультач
@@ -7185,13 +7205,13 @@ https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=f4
 #EXTINF:-1 group-title="Детские" tvg-id="smotrim-100-detskoe" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/901/595/3.png",Смотрим 100% Детское
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://stream.smotrim.ru/hls3/fasttv05/playlist.m3u8?entity=channel&id=397&sign=3f2815ff49d992157fb3d2e817d17cfa
-#EXTINF:-1 group-title="Детские" tvg-id="tamyr",Тамыр
+#EXTINF:-1 group-title="Детские" tvg-id="tamyr" tvg-logo="https://pic.rtbcdn.ru/user/5a/69/5a697efae23ac7a240027d9c8a33064c.jpg?width=200",Тамыр
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bstonline.mediacdn.ru/cdn/tamyr/playlist.m3u8
-#EXTINF:-1 group-title="Детские" tvg-id="tooku",Тооку HD
+#EXTINF:-1 group-title="Детские" tvg-id="tooku" tvg-logo="https://pic.rtbcdn.ru/user/2026-07-13/33/f9/33f939e96d0a365253ce5af1d66f6f36.jpg?width=200",Тооку HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
-#EXTINF:-1 group-title="Детские" tvg-id="2na2"" tvg-logo="https://pic.rtbcdn.ru/video/8f/81/8f81d6eee5dd79054a3559dea18c1175.jpg?width=85",2x2,
+#EXTINF:-1 group-title="Детские" tvg-id="2na2"" tvg-logo="https://pic.rtbcdn.ru/video/8f/81/8f81d6eee5dd79054a3559dea18c1175.jpg?width=200",2x2,
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=UHl1aj32QF5YApI00ikJaA&e=2096217006&scheme=https
 #EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-08/7c/51/7c517346ff960196d4032ea511e6e1be.jpg?width=200",Wasabi la chaine anime
@@ -7200,10 +7220,10 @@ https://bl.rutube.ru/livestream/ee3c34823d370bae91c0a7c1bd5b502c/index.m3u8?s=EM
 #EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-24/7b/76/7b76859627f9cce825152c5f31054672.jpg?width=200",Мультимейшн
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=HOxDLhlYmQIzBxO1-7qr7Q&e=2096219150&scheme=https
-#EXTINF:-1 group-title="Детские" tvg-id="nickelodeon-ru" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/be/30/be30dccb3d48fb487ae9f753146abf4d.jpg?width=85",Nickelodeon
+#EXTINF:-1 group-title="Детские" tvg-id="nickelodeon-ru" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/be/30/be30dccb3d48fb487ae9f753146abf4d.jpg?width=200",Nickelodeon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/e902c1a059034a1537430b2aa5aedece/index.m3u8?s=rQngtgHWJfMpk0ZLGlC4-Q&e=2096219172&scheme=https
-#EXTINF:-1 group-title="Детские" tvg-id="cartoon-network" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/43/ce/43cee89724524828098e3aaadeb06d6f.jpg?width=85",Cartoon Network
+#EXTINF:-1 group-title="Детские" tvg-id="cartoon-network" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/43/ce/43cee89724524828098e3aaadeb06d6f.jpg?width=200",Cartoon Network
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=b5qcShpfGmxSrJHfioKnIA&e=2096219192&scheme=https
 #EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-18/2b/54/2b542ef6e1b644244296338f14173661.jpg?width=200",Мультач
@@ -7215,18 +7235,18 @@ https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=q0
 #EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-25/51/5b/515ba20c74cb650d45b3d81f1e50f540.jpg?width=200",Анимач
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=CzSnxUfqTflFvOBWv93uHw&e=2096218146&scheme=https
-#EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult",Mr.Bean Cartoon
+#EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/user/2025-04-11/55/e9/55e9122d5ec425d75fa6f36d93979e2f.jpg?width=200",Mr.Bean Cartoon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/0e9e44725d5d5ab7ee92c10b40215419/index.m3u8?s=x2-KvlIlDO7JTvW9rPHDVA&e=2066519767&scheme=https
-#EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://i.postimg.cc/cJpG67kN/unnamed.png",Big Bug Bunny
+#EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://static.rutubelist.ru/static/img/_thumb_default_04.png?size=s",Big Bug Bunny
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://video1.getstreamhosting.com:1936/8006/8006/playlist.m3u8
-#EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://i.postimg.cc/3rZzHHh0/1.png",Tom and Jerry
+#EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/video/2025-01-26/fe/b5/feb5f17393605a9dd75fb2a8d2da83cd.jpg?width=200",Tom and Jerry
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
-#EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://i.postimg.cc/RCgvJhdQ/image.png",СоюзМультфильм
+#EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/userchannel/2026-12-17/5e/13/5e13cc961e4b8f742273b07e5e0c9105.jpg?width=200",СоюзМультфильм
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://194.26.229.213/souzmultfilm/index.m3u8
-#EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://i.postimg.cc/BvqS8HVV/1.png",Чип и Дейл
+#EXTINF:-1 group-title="Детские" tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/video/c7/12/c712f9d2056456cde24f9b84f0565564.png?width=200",Чип и Дейл
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 #EXTINF:-1 tvg-id="Ani.ru@SD" tvg-logo="https://i.imgur.com/i2AP0hp.png" group-title="Детские",Ani (576p)
@@ -7627,8 +7647,8 @@ https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
 #EXTINF:-1 tvg-id="TeenageMutantNinjaTurtles.de@IT" tvg-logo="https://images.pluto.tv/channels/62619405c733e8000732d1fe/colorLogoPNG.png" group-title="Детские",Teenage Mutant Ninja Turtles (720p)
 https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
-#EXTINF:-1 tvg-id="TeletoonPlus.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png" group-title="Детские",Teletoon+
-http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
+#EXTINF:-1 tvg-id="TeletoonPlus.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png" group-title="Детские",Teletoon+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
 #EXTINF:-1 tvg-id="TigueritoTV.do@HD" tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" group-title="Детские",Tiguerito TV (720p) [Not 24/7]
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 #EXTINF:-1 tvg-id="TLPlus.sv@HD" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" group-title="Детские",TL+ (1080p)
@@ -7656,7 +7676,7 @@ http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8
 https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
 #EXTINF:-1 tvg-id="YuGiOhenespanol.us@SD" tvg-logo="https://i.imgur.com/VH8RiHg.png" group-title="Детские",Yu-Gi-Oh! en espanol (1080p)
 https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="ntv" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-12/6c/65/6c65cb6ac729445b1a81407f6ce2ebe4.jpg?width=85",НТВ
+#EXTINF:-1 group-title="Познавательные" tvg-id="ntv" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-12/6c/65/6c65cb6ac729445b1a81407f6ce2ebe4.jpg?width=200",НТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=8FgpEuTdIqhiHgcCKxvjpA&e=2096211725&scheme=https
 #EXTINF:-1 group-title="Познавательные" tvg-id="ntv-pravo" tvg-logo="https://cdn2-static.ntv.ru/home/news/20180314/ntv_law.png",НТВ-Право
@@ -7668,138 +7688,138 @@ https://cdn.ntv.ru/th_style/index.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-id="ntv-sledstvie-veli" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/sledstvie_veli_llive.jpg",НТВ Следствие вели
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://cdn-dvr.ntv.ru/sledstvie/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="spas" tvg-logo="https://pic.rtbcdn.ru/video/bf/51/bf513262303215470fac8c043a8f2008.jpg?width=85",Спас
+#EXTINF:-1 group-title="Познавательные" tvg-id="spas" tvg-logo="https://pic.rtbcdn.ru/video/bf/51/bf513262303215470fac8c043a8f2008.jpg?width=200",Спас
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=4fEvKs_GT-xAZXfi47gdjA&e=2096208599&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="piatnica" tvg-logo="https://pic.rtbcdn.ru/video/f6/30/f63059849e2cfee5b73ec6f73d2c16e6.jpg?width=85",Пятница!
+http://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-id="piatnica" tvg-logo="https://pic.rtbcdn.ru/video/f6/30/f63059849e2cfee5b73ec6f73d2c16e6.jpg?width=200",Пятница!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=YF5gJmapMth9ksWb8sjXJQ&e=2096216691&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="zvezda" tvg-logo="https://pic.rtbcdn.ru/video/6b/6b/6b6be08b028b7698add5ded5887bda22.jpg?width=85",Звезда
+#EXTINF:-1 group-title="Познавательные" tvg-id="zvezda" tvg-logo="https://pic.rtbcdn.ru/video/6b/6b/6b6be08b028b7698add5ded5887bda22.jpg?width=200",Звезда
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-id="zvezda-plus" tvg-logo="https://images.restream-media.net/images/ch4dj3jmhk079s3jpifg.png",Звезда Плюс
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="mir" tvg-logo="https://pic.rtbcdn.ru/video/2025-11-14/39/9b/399b50d8d10a5751fd794666b688a720.jpg?width=85",МИР
+#EXTINF:-1 group-title="Познавательные" tvg-id="mir" tvg-logo="https://pic.rtbcdn.ru/video/2025-11-14/39/9b/399b50d8d10a5751fd794666b688a720.jpg?width=200",МИР
 https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="ots" tvg-logo="https://pic.rtbcdn.ru/video/7a/25/7a25f0c83aa2213086ce79b49776ebdc.jpg?width=85",ОТС HD
+#EXTINF:-1 group-title="Познавательные" tvg-id="ots" tvg-logo="https://pic.rtbcdn.ru/video/7a/25/7a25f0c83aa2213086ce79b49776ebdc.jpg?width=200",ОТС HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/39c5bfe012402990e6402eded8bdc761/index.m3u8?s=oOW1IYZ2JL33pSUzpH6Jaw&e=2096211087&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="78kanal" tvg-logo="https://pic.rtbcdn.ru/video/9b/34/9b34b6c83859a0c55a8444c7181d0bc7.jpg?width=85",Канал 78
+#EXTINF:-1 group-title="Познавательные" tvg-id="78kanal" tvg-logo="https://pic.rtbcdn.ru/video/9b/34/9b34b6c83859a0c55a8444c7181d0bc7.jpg?width=200",Канал 78
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=xCOby0MdpXQ4Pl3ajOtMGA&e=2096219527&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="nntv" tvg-logo="https://pic.rtbcdn.ru/video/8d/b1/8db15fbd503301efecc1e7a89e3cde0e.jpg?width=85",ННТВ
+#EXTINF:-1 group-title="Познавательные" tvg-id="nntv" tvg-logo="https://pic.rtbcdn.ru/video/8d/b1/8db15fbd503301efecc1e7a89e3cde0e.jpg?width=200",ННТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=40lQ6vO3U6svT1MWf84LjA&e=2096219548&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="enisey-region" tvg-logo="https://pic.rtbcdn.ru/video/5f/7f/5f7f6542298c97375a34e666788d5ca7.jpg?width=85",Енисей
+#EXTINF:-1 group-title="Познавательные" tvg-id="enisey-region" tvg-logo="https://pic.rtbcdn.ru/video/5f/7f/5f7f6542298c97375a34e666788d5ca7.jpg?width=200",Енисей
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/5835cd10c04311e400f2ed19b1b2fe8b/index.m3u8?s=iI3J5hcZTUr_uvFaY7XPsg&e=2096213798&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="lot-47" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-02/3e/57/3e5705b8ae012cb674df285db1ddc537.jpg?width=85",Лен ТВ 24
+#EXTINF:-1 group-title="Познавательные" tvg-id="lot-47" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-02/3e/57/3e5705b8ae012cb674df285db1ddc537.jpg?width=200",Лен ТВ 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://stream.smotrim.ru/hls/lentv24/playlist_5.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="rifey-tv" tvg-logo="https://pic.rtbcdn.ru/video/3b/81/3b81d4abdaa6a742dda888fdb904b3a8.jpg?width=85",Рифей-ТВ
+#EXTINF:-1 group-title="Познавательные" tvg-id="rifey-tv" tvg-logo="https://pic.rtbcdn.ru/video/3b/81/3b81d4abdaa6a742dda888fdb904b3a8.jpg?width=200",Рифей-ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=LUrge9TyWm_Bh60KqLZZhA&e=2096214045&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="41region" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-03/23/74/2374465fa8b6e0bc1f9fc4301b77d709.jpg?width=85",41 Регион
+#EXTINF:-1 group-title="Познавательные" tvg-id="41region" tvg-logo="https://pic.rtbcdn.ru/video/2025-09-03/23/74/2374465fa8b6e0bc1f9fc4301b77d709.jpg?width=200",41 Регион
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/aff0a2b356d2e1eef55bdb868be4dcc3/index.m3u8?s=NaHBJ4UbTzpQEVU6b8XfXw&e=2096214142&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="volga" tvg-logo="https://pic.rtbcdn.ru/video/2025-12-24/fe/2f/fe2f8f9296c453800e2a073a13c7626e.jpg?width=85",Волга
+#EXTINF:-1 group-title="Познавательные" tvg-id="volga" tvg-logo="https://pic.rtbcdn.ru/video/2025-12-24/fe/2f/fe2f8f9296c453800e2a073a13c7626e.jpg?width=200",Волга
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/bed2dcda74004e4e9a61966d2848c027/index.m3u8?s=cX-LkkjEdpu-NvTYh9yD4w&e=2096214240&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="kanal-12-cherepovec" tvg-logo="https://pic.rtbcdn.ru/video/d6/31/d63100c03dd2781746d124164c535daa.jpg?width=85",Канал 12
+#EXTINF:-1 group-title="Познавательные" tvg-id="kanal-12-cherepovec" tvg-logo="https://pic.rtbcdn.ru/video/d6/31/d63100c03dd2781746d124164c535daa.jpg?width=200",Канал 12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=msQ2YPlGtL9i5kcac6wg0Q&e=2096219590&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="pervy-krymsky" tvg-logo="https://pic.rtbcdn.ru/video/eb/cb/ebcbd35ec04f20398692afce748dce95.jpg?width=85",Первый крымский
+#EXTINF:-1 group-title="Познавательные" tvg-id="pervy-krymsky" tvg-logo="https://pic.rtbcdn.ru/video/eb/cb/ebcbd35ec04f20398692afce748dce95.jpg?width=200",Первый крымский
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/3bbbfe178e58ca0830a701e0624f20d8/index.m3u8?s=xFn879wkqFgViy00WRiRBQ&e=2096214381&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="yurgan" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/8e/6c/8e6c206dbff0c8a35c0f906c5ecb0188.jpg?width=85",Юрган
+#EXTINF:-1 group-title="Познавательные" tvg-id="yurgan" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/8e/6c/8e6c206dbff0c8a35c0f906c5ecb0188.jpg?width=200",Юрган
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://rt-nw-komi-htlive.cdn.ngenix.net/hls/CH_R01_YURGAN/variant.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="yugra" tvg-logo="https://pic.rtbcdn.ru/video/64/92/6492ed48fbc5698e50387e931acaa762.jpg?width=85",Югра
+#EXTINF:-1 group-title="Познавательные" tvg-id="yugra" tvg-logo="https://pic.rtbcdn.ru/video/64/92/6492ed48fbc5698e50387e931acaa762.jpg?width=200",Югра
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/360eabf2bf139f0a97b971c4b92d09b6/index.m3u8?s=XefYhCXty_KhLpLmFrExrQ&e=2096214562&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="prima" tvg-logo="https://pic.rtbcdn.ru/video/f3/e7/f3e759b3ec0349ff4c1d5a9cba7e8f00.jpg?width=85",Прима
+#EXTINF:-1 group-title="Познавательные" tvg-id="prima" tvg-logo="https://pic.rtbcdn.ru/video/f3/e7/f3e759b3ec0349ff4c1d5a9cba7e8f00.jpg?width=200",Прима
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/3fd26103b82508289ef7b7f60c77d9c8/index.m3u8?s=zM9RViQbimKtEm-IQuRtfA&e=2096214612&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="don-24" tvg-logo="https://pic.rtbcdn.ru/video/eb/06/eb064e56518545e2a9343e1fa51ae360.jpg?width=85",ДОН 24
+#EXTINF:-1 group-title="Познавательные" tvg-id="don-24" tvg-logo="https://pic.rtbcdn.ru/video/eb/06/eb064e56518545e2a9343e1fa51ae360.jpg?width=200",ДОН 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/72ced5d533f940251e5e4bd5d61f6bc9/index.m3u8?s=VttbmxOKL-Skc842qe77pw&e=2096214692&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="arig-us-24" tvg-logo="https://pic.rtbcdn.ru/video/eb/00/eb0048bb2bac1bad414dc9e2611e6fba.jpg?width=85",Ариг Ус 24
+#EXTINF:-1 group-title="Познавательные" tvg-id="arig-us-24" tvg-logo="https://pic.rtbcdn.ru/video/eb/00/eb0048bb2bac1bad414dc9e2611e6fba.jpg?width=200",Ариг Ус 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/5d9273a93631b87a3bbdc883bb3a58cb/index.m3u8?s=7g9rqIz8Wlh1B5iSjCLixg&e=2096217084&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="buriaad" tvg-logo="https://pic.rtbcdn.ru/video/c1/d5/c1d5cf2df43bc3d7b6abab686f48f8b2.jpg?width=85",Буряад ТВ
+#EXTINF:-1 group-title="Познавательные" tvg-id="buriaad" tvg-logo="https://pic.rtbcdn.ru/video/c1/d5/c1d5cf2df43bc3d7b6abab686f48f8b2.jpg?width=200",Буряад ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/55fec7f2c11f4decc66568fca39f26b2/index.m3u8?s=omDTvIgTWDC6DOqUsRMhVA&e=2096217151&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="lipeckoe-vremia" tvg-logo="https://pic.rtbcdn.ru/video/45/8f/458f48a438a564b65beec5758b0ed3c4.png?width=85",Липецкое время
+#EXTINF:-1 group-title="Познавательные" tvg-id="lipeckoe-vremia" tvg-logo="https://pic.rtbcdn.ru/video/45/8f/458f48a438a564b65beec5758b0ed3c4.png?width=200",Липецкое время
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=EbpsveYsaiQtBn4yuZY_7g&e=2096214743&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="vremia-n" tvg-logo="https://pic.rtbcdn.ru/video/2025-12-24/9d/4e/9d4ef6dc83ebb57bea4ca1d21519226f.jpg?width=85",Волга 24
+#EXTINF:-1 group-title="Познавательные" tvg-id="vremia-n" tvg-logo="https://pic.rtbcdn.ru/video/2025-12-24/9d/4e/9d4ef6dc83ebb57bea4ca1d21519226f.jpg?width=200",Волга 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/e30732c0045af997cb7312822534522f/index.m3u8?s=CsmK5endHjJw8sMlkVsl4A&e=2096214793&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="7kanal-krasnoyarsk" tvg-logo="https://pic.rtbcdn.ru/video/d5/b0/d5b036caf4ea1911e8f18aee3bc237b9.jpg?width=85",7 канал Красноярск
+#EXTINF:-1 group-title="Познавательные" tvg-id="7kanal-krasnoyarsk" tvg-logo="https://pic.rtbcdn.ru/video/d5/b0/d5b036caf4ea1911e8f18aee3bc237b9.jpg?width=200",7 канал Красноярск
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/a0e83fe5c23fc219886f7d7f084a8cb4/index.m3u8?s=7lAafoenK-H71ZJd33KEMg&e=2096214959&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="yamal-region" tvg-logo="https://pic.rtbcdn.ru/video/1d/6a/1d6a85ec7b18448852a8d8083b89b2cb.jpg?width=85",Ямал-Регион
+#EXTINF:-1 group-title="Познавательные" tvg-id="yamal-region" tvg-logo="https://pic.rtbcdn.ru/video/1d/6a/1d6a85ec7b18448852a8d8083b89b2cb.jpg?width=200",Ямал-Регион
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=Dr81aU2dq5J3YMer_KEiiA&e=2096215121&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="tolk" tvg-logo="https://pic.rtbcdn.ru/video/3b/3f/3b3f3582412a7df41b5fbf595a9b31f0.jpg?width=85",ТОЛК (Барнаул)
+#EXTINF:-1 group-title="Познавательные" tvg-id="tolk" tvg-logo="https://pic.rtbcdn.ru/video/3b/3f/3b3f3582412a7df41b5fbf595a9b31f0.jpg?width=200",ТОЛК (Барнаул)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/video/13/7a/137a45eae1a2345ebe4e08ea452df4f0.jpg?width=200",Импульс Севера
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/342a3e4f3c9bb0d7830a52af0d956c44/index.m3u8?s=TyvaL-3zgL_5jk23fJyYiQ&e=2096215305&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="86-surgut" tvg-logo="https://pic.rtbcdn.ru/video/8d/f1/8df1ff1cdcd8347df066aaa2e317b545.jpg?width=85",86 Сургут
+#EXTINF:-1 group-title="Познавательные" tvg-id="86-surgut" tvg-logo="https://pic.rtbcdn.ru/video/8d/f1/8df1ff1cdcd8347df066aaa2e317b545.jpg?width=200",86 Сургут
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/813dc0c5a944559e7e52b840d09a84f6/index.m3u8?s=DohDg02zoNzNb4zFWhAuRg&e=2096215451&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="mtv-volgograd" tvg-logo="https://pic.rtbcdn.ru/video/2c/de/2cde73bbf30ebc3559df6e6e9caa0565.jpg?width=85",МТВ Волгоград
+#EXTINF:-1 group-title="Познавательные" tvg-id="mtv-volgograd" tvg-logo="https://pic.rtbcdn.ru/video/2c/de/2cde73bbf30ebc3559df6e6e9caa0565.jpg?width=200",МТВ Волгоград
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/1839496ed8242ed47f5c540e25d4ba3f/index.m3u8?s=qKXF3DtJiDM7GfdQwXhqkg&e=2096215613&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="prodvizhenie-pl3" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-07/68/d8/68d84c5416ebd952d281895a3dfaa584.jpg?width=85",Продвижение
+#EXTINF:-1 group-title="Познавательные" tvg-id="prodvizhenie-pl3" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-07/68/d8/68d84c5416ebd952d281895a3dfaa584.jpg?width=200",Продвижение
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_PRODVIZHENIE/variant.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="aris24" tvg-logo="https://pic.rtbcdn.ru/video/eb/57/eb5778caddb24eca019f12ebec579df7.jpg?width=85",АРИС 24
+#EXTINF:-1 group-title="Познавательные" tvg-id="aris24" tvg-logo="https://pic.rtbcdn.ru/video/eb/57/eb5778caddb24eca019f12ebec579df7.jpg?width=200",АРИС 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=WxfrUNlsITDek8zQ6E1U8A&e=2096215664&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="mir-24" tvg-logo="https://pic.rtbcdn.ru/video/2025-11-14/b3/08/b308de226cafcc361936f6174fe15422.jpg?width=85",МИР 24
+#EXTINF:-1 group-title="Познавательные" tvg-id="mir-24" tvg-logo="https://pic.rtbcdn.ru/video/2025-11-14/b3/08/b308de226cafcc361936f6174fe15422.jpg?width=200",МИР 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/43269ba8fb179e298b1e497f557e8d2d/index.m3u8?s=pHiw8X2NeDZnHkXCWbkQNw&e=2096301559&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="rt-news" tvg-logo="https://pic.rtbcdn.ru/video/ed/ee/edee05190a88355968968bb62a6e2c04.jpg?width=85",RT News
+#EXTINF:-1 group-title="Познавательные" tvg-id="rt-news" tvg-logo="https://pic.rtbcdn.ru/video/ed/ee/edee05190a88355968968bb62a6e2c04.jpg?width=200",RT News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/e553770139adc990ee5f54972ff4121b/index.m3u8?s=mEVq9nUqgB7si_AQReuVbw&e=2096215775&scheme=https
 #EXTINF:-1 group-title="Познавательные" tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/video/59/f3/59f30518fabc2e0145c2e6d27cbc23df.jpg?width=200",Царьград
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=ZOPxA_cOXG11rVtxng5vUw&e=2096215822&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="360-podmoskovie" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-27/a4/31/a431e29485490fa659253294045bee27.jpg?width=85",360
+#EXTINF:-1 group-title="Познавательные" tvg-id="360-podmoskovie" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-27/a4/31/a431e29485490fa659253294045bee27.jpg?width=200",360
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=n8LnFcVW8wQREjsI2mK4AA&e=2096708087&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="vmeste-rf" tvg-logo="https://pic.rtbcdn.ru/video/b6/3e/b63edf4969c8d795d3b0da83713ff8c8.jpg?width=85",Вместе-РФ
+#EXTINF:-1 group-title="Познавательные" tvg-id="vmeste-rf" tvg-logo="https://pic.rtbcdn.ru/video/b6/3e/b63edf4969c8d795d3b0da83713ff8c8.jpg?width=200",Вместе-РФ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
-https://cdn-01.bonus-tv.ru/vmesterf/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="krik-tv" tvg-logo="https://pic.rtbcdn.ru/video/dd/7d/dd7dde0345a5213af5b275d860116560.jpg?width=85",КРИК-ТВ
+https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-id="krik-tv" tvg-logo="https://pic.rtbcdn.ru/video/dd/7d/dd7dde0345a5213af5b275d860116560.jpg?width=200",КРИК-ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
-http://cdn-01.bonus-tv.ru:80/kriktv_edge/index.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="oxotnik-i-rybolov" tvg-logo="https://pic.rtbcdn.ru/video/e0/2f/e02f8df80c33b519473e37e361eaa834.jpg?width=85",Охотник и рыболов
+http://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-id="oxotnik-i-rybolov" tvg-logo="https://pic.rtbcdn.ru/video/e0/2f/e02f8df80c33b519473e37e361eaa834.jpg?width=200",Охотник и рыболов
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=GwiKGr0YJ3XGEygi5YPCbw&e=2096217250&scheme=https
 #EXTINF:-1 group-title="Познавательные" tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/user/34/dc/34dca3d97455e8761cd461e85f4ff7df.jpg",Первый библиотечный
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/0ec51e679d76f100fc9143dca1e8a197/index.m3u8?s=ZH4XV6T7jgVL_xdxa3qJcQ&e=2096760152&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="zagorodny" tvg-logo="https://pic.rtbcdn.ru/video/09/6d/096da1c750132aad8cd829a78c94c298.jpg?width=85",Загородный
+#EXTINF:-1 group-title="Познавательные" tvg-id="zagorodny" tvg-logo="https://pic.rtbcdn.ru/video/09/6d/096da1c750132aad8cd829a78c94c298.jpg?width=200",Загородный
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=WdIHZxpK-cn5fRhLlpxNpA&e=2096217358&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="ratnik" tvg-logo="https://pic.rtbcdn.ru/video/48/8c/488cbdf145d15b7fb5817d4334837525.jpg?width=85",РАТНИК
+#EXTINF:-1 group-title="Познавательные" tvg-id="ratnik" tvg-logo="https://pic.rtbcdn.ru/video/48/8c/488cbdf145d15b7fb5817d4334837525.jpg?width=200",РАТНИК
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/13b0320238d7938a2deffb4065068986/index.m3u8?s=17RP2WZINLZOx6w-wwdqeA&e=2096217429&scheme=https
 #EXTINF:-1 group-title="Познавательные" tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-24/36/d5/36d551370ccf3a7fe75513dc2f956226.jpg?width=200",AKC.tv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/89e4d6310399df1d824f861e4b312b49/index.m3u8?s=1EzVanGqV1EXkJWZAqHqMA&e=2096217497&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="tbn-ru" tvg-logo="https://pic.rtbcdn.ru/video/25/ff/25ffabbd32f3559144befd3de0bbb554.jpg?width=85",ТБН
+#EXTINF:-1 group-title="Познавательные" tvg-id="tbn-ru" tvg-logo="https://pic.rtbcdn.ru/video/25/ff/25ffabbd32f3559144befd3de0bbb554.jpg?width=200",ТБН
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/f0c302d2736a4066564b9b929b69507c/index.m3u8?s=OX3n8hEHWmzTqyweKfVaEg&e=2096218656&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="muzykamodatv" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-30/d7/1e/d71e85006d7aea0d1fd5c90e302dea5c.jpg?width=85",Музыка Мода ТВ
+#EXTINF:-1 group-title="Познавательные" tvg-id="muzykamodatv" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-30/d7/1e/d71e85006d7aea0d1fd5c90e302dea5c.jpg?width=200",Музыка Мода ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=Q8R5u-VIDqxuYRp8hq3BYw&e=2096159020&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="zhar-ptica" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-07/67/63/676300c1303a0fc47984fea36ac14c89.jpg?width=85",Жар-Птица
+#EXTINF:-1 group-title="Познавательные" tvg-id="zhar-ptica" tvg-logo="https://pic.rtbcdn.ru/video/2026-11-07/67/63/676300c1303a0fc47984fea36ac14c89.jpg?width=200",Жар-Птица
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=SkLunP3Y1vTRN8tiUP9Pvg&e=2096159015&scheme=https
 #EXTINF:-1 group-title="Познавательные" tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/video/2025-02-17/bc/53/bc539df910aac0d7488fbdba3c45fe22.jpg?width=200",HHQ
@@ -7808,55 +7828,55 @@ https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=vy
 #EXTINF:-1 group-title="Познавательные" tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/video/2025-08-08/dd/ca/ddca346b3a35b8d8a16f1bc3002a071e.jpg?width=200",WaterBear
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/8ceccbefd972496f7c2dd5a7acc476fc/index.m3u8?s=ZugWPtgLq16n1mLAnM1uYA&e=2096201648&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="rzhd-tv" tvg-logo="https://pic.rtbcdn.ru/video/2025-12-20/d1/50/d150af6afc50c576581d2923dcfb5f3a.jpg?width=85",РЖД ТВ
+#EXTINF:-1 group-title="Познавательные" tvg-id="rzhd-tv" tvg-logo="https://pic.rtbcdn.ru/video/2025-12-20/d1/50/d150af6afc50c576581d2923dcfb5f3a.jpg?width=200",РЖД ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/fc2476d9dea912529d8b996f6d330202/index.m3u8?s=vGfgWztzcjc3drMJAfs5uQ&e=2096201687&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="insit-tv" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-23/c7/45/c745d46623aca55abbd274e1175de0f6.jpg?width=85",ЮУрГУ
+#EXTINF:-1 group-title="Познавательные" tvg-id="insit-tv" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-23/c7/45/c745d46623aca55abbd274e1175de0f6.jpg?width=200",ЮУрГУ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=OQAv3wetc4hBaoy6nobRcQ&e=2096219800&scheme=https
 #EXTINF:-1 group-title="Познавательные" tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/video/2025-04-30/e4/8f/e48ff4dbc78a47d9a8d7b59faac55f97.jpg?width=200",Сангат
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=n3QPDKWjDZu10x1oBRiWrw&e=2096219819&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="bolshaya-azia" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-05/44/cb/44cb69bfb036934263314f29e7c8a4a8.jpg?width=85",Большая Азия
+#EXTINF:-1 group-title="Познавательные" tvg-id="bolshaya-azia" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-05/44/cb/44cb69bfb036934263314f29e7c8a4a8.jpg?width=200",Большая Азия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=P-Cu51CN9ooUb_D5vukgFA&e=2096219841&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="pro-business" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-26/4d/d0/4dd0b1b359123837770b8d93de9c8dc1.jpg?width=85",Про бизнес
+#EXTINF:-1 group-title="Познавательные" tvg-id="pro-business" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-26/4d/d0/4dd0b1b359123837770b8d93de9c8dc1.jpg?width=200",Про бизнес
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="ruskorabl" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-16/cb/75/cb75406e72b025341091f12ff51e8bff.jpg?width=85",Плюс минус 16
+#EXTINF:-1 group-title="Познавательные" tvg-id="ruskorabl" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-16/cb/75/cb75406e72b025341091f12ff51e8bff.jpg?width=200",Плюс минус 16
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/99d4597cea881a27cf7dd6e65a74dade/index.m3u8?s=5vpw1YIvS7pe_VvIuXIYhA&e=2096159039&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="myy" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-06/87/30/8730c213db0d856ed1374b5f8fe08c4c.jpg?width=85",Мы
+#EXTINF:-1 group-title="Познавательные" tvg-id="myy" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-06/87/30/8730c213db0d856ed1374b5f8fe08c4c.jpg?width=200",Мы
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=0fmpnBiZ4VcnKtQoAWuLnw&e=2096217693&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="centralnoye-tv" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-27/6e/96/6e96209443bd19b6fe451b90d95e556c.jpg?width=85",Центральное телевидение
+#EXTINF:-1 group-title="Познавательные" tvg-id="centralnoye-tv" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-27/6e/96/6e96209443bd19b6fe451b90d95e556c.jpg?width=200",Центральное телевидение
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/d751dcb6c61658ec76461bc166d6e529/index.m3u8?s=BLkhMigwyk-2b1445X0e3g&e=2096203690&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="kultura" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-14/c9/cc/c9cc506de874ecf22cbc2005ecc2891a.jpg?width=85",Россия К
+#EXTINF:-1 group-title="Познавательные" tvg-id="kultura" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-14/c9/cc/c9cc506de874ecf22cbc2005ecc2891a.jpg?width=200",Россия К
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="kultura" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-14/c9/cc/c9cc506de874ecf22cbc2005ecc2891a.jpg?width=85",Россия Культура
+#EXTINF:-1 group-title="Познавательные" tvg-id="kultura" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-14/c9/cc/c9cc506de874ecf22cbc2005ecc2891a.jpg?width=200",Россия Культура
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="national-geographic" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-17/3a/e1/3ae1d45391549529259eaf68a0de5e98.jpg?width=85",National Geographic
+#EXTINF:-1 group-title="Познавательные" tvg-id="national-geographic" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-17/3a/e1/3ae1d45391549529259eaf68a0de5e98.jpg?width=200",National Geographic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/2619fc295c16585ef018041d88f14db0/index.m3u8?s=wSTAewAJj0ddef6h4cbWFw&e=2096301760&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="discovery-channel" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-17/4e/19/4e1924755dc60b927be6f65eb92f5f6f.jpg?width=85",Discovery Channel
+#EXTINF:-1 group-title="Познавательные" tvg-id="discovery-channel" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-17/4e/19/4e1924755dc60b927be6f65eb92f5f6f.jpg?width=200",Discovery Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=mHVl1mUu94ORckMmM0DwLQ&e=2096158991&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="tlc" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-17/0c/65/0c6572efdc66c6ff42521feacf1821c2.jpg?width=85",TLC
+#EXTINF:-1 group-title="Познавательные" tvg-id="tlc" tvg-logo="https://pic.rtbcdn.ru/video/2026-08-17/0c/65/0c6572efdc66c6ff42521feacf1821c2.jpg?width=200",TLC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=ejYMMhXUHWFu35T3T5It_w&e=2096217744&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="nat-geo-wild" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/f5/85/f5857e2ffab6591c949552bdff48539d.jpg?width=85",Nat Geo Wild
+#EXTINF:-1 group-title="Познавательные" tvg-id="nat-geo-wild" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/f5/85/f5857e2ffab6591c949552bdff48539d.jpg?width=200",Nat Geo Wild
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/c11af26c0ab831ce6c37a4888056479b/index.m3u8?s=NszTdCf6_s9tEWuxD2UY9w&e=2096203814&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="animal-planet-eu" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/36/4f/364ff4b25adc4aaed5cf823b258dd56a.jpg?width=85",Animal Planet
+#EXTINF:-1 group-title="Познавательные" tvg-id="animal-planet-eu" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/36/4f/364ff4b25adc4aaed5cf823b258dd56a.jpg?width=200",Animal Planet
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=e6VyJ99e_OWbWG6pMXUPig&e=2096203858&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="id-xtra-eu" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/69/0c/690cbd1fad8f12549bc74f7d6fd5fbac.jpg?width=85",ID Xtra
+#EXTINF:-1 group-title="Познавательные" tvg-id="id-xtra-eu" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/69/0c/690cbd1fad8f12549bc74f7d6fd5fbac.jpg?width=200",ID Xtra
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=qFqb8XS3QzSzBDPF49_9Ow&e=2096203894&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="travel-channel" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/a8/da/a8da9243c3eb734a62a1f59d758b7309.jpg?width=85",Travel Channel HD
+#EXTINF:-1 group-title="Познавательные" tvg-id="travel-channel" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-04/a8/da/a8da9243c3eb734a62a1f59d758b7309.jpg?width=200",Travel Channel HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/4196566bc9c3b7b854074ad1a9a2db36/index.m3u8?s=srY7S8hIfmsqWHRhMny3bQ&e=2096218019&scheme=https
 #EXTINF:-1 group-title="Познавательные" tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/video/2026-09-25/1c/01/1c01996f7f9f1f635ba8421a4c791e63.jpg?width=200",Образовач
@@ -7865,7 +7885,7 @@ https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=xH
 #EXTINF:-1 group-title="Познавательные" tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/video/2025-03-11/52/03/520345dda423bb762bcab7a9bad78572.jpg?width=200",ТБВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=ctfrHBSXV7DmBJU5L9oecw&e=2096159024&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="luxury" tvg-logo="https://pic.rtbcdn.ru/video/6d/5f/6d5f514ce5336f5319bb31b4da480ff8.jpg?width=85",Luxury SD
+#EXTINF:-1 group-title="Познавательные" tvg-id="luxury" tvg-logo="https://pic.rtbcdn.ru/video/6d/5f/6d5f514ce5336f5319bb31b4da480ff8.jpg?width=200",Luxury SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/5e5c002f266cbb781058c145b0522b5c/index.m3u8?s=XlW0fHnoz0tMR1oxYNtWUQ&e=2096220008&scheme=https
 #EXTINF:-1 group-title="Познавательные" tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-29/e3/fe/e3fedd84213540ef2e185727f2ff0e7e.jpg?width=200",Как живут Тигран и Лея. Калининградский зоопарк
@@ -7895,25 +7915,31 @@ https://bl.rutube.ru/livestream/a996e6508b2ff81cd523dae2d14f7bf6/index.m3u8?s=gd
 #EXTINF:-1 group-title="Познавательные" tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-09/b4/22/b422cb51aae61c450e29574b06685ba1.jpg?width=200",Невский проспект. Онлайн веб-камера Санкт-Петербург
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/746aa7922a210086f18daff094a5e63d/index.m3u8?s=BoRDJuJ3GQ7--ycDFxN5-Q&e=2096206563&scheme=https
-#EXTINF:-1 group-title="Познавательные" tvg-id="kamin" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Камин
+#EXTINF:-1 group-title="Познавательные" tvg-id="zvezda" tvg-logo="https://pic.rtbcdn.ru/video/6b/6b/6b6be08b028b7698add5ded5887bda22.jpg?width=200",Звезда
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
+http://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-id="kamin" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://dantser.ru/wp-content/uploads/2024/05/ДТВ-камин_1.jpg",Камин
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="kongresstv",Конгресс ТВ HD
+#EXTINF:-1 group-title="Познавательные" tvg-id="kongresstv" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/d3iv1egmifeeujk3fk7g.png",Конгресс ТВ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://live-4.otcnet.ru/504/135/1080p/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-id="muzhskoy" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/d1d8bvgmife5ufrs5h2g.png",Мужской
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
+https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-id="neizvestnaya-rosia" tvg-logo="https://cdn2-static.ntv.ru/home/news/2023/20230511/ntvrussia.png",Неизвестная Россия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://cdn.ntv.ru/unknown_russia/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="nasha-tema",Наша тема
+#EXTINF:-1 group-title="Познавательные" tvg-id="nasha-tema" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/channel_logos/logo_5b6c52e8b2de77ea87e3fc74.png?width=170&height=96&quality=93",Наша тема
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://live-3.otcnet.ru/nashatema/index.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="rtd-ru",RTД Русский
+#EXTINF:-1 group-title="Познавательные" tvg-id="rtd-ru" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/civo8u3ir4ssk120kv5g.png",RTД Русский
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные" tvg-id="sovsek",Top Secret
+#EXTINF:-1 group-title="Познавательные" tvg-id="sovsek" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/thumb/a/a9/Совершенно_секретно.gif/152px-Совершенно_секретно.gif",Top Secret
 #EXTVLCOPT:http-referrer=https://sovsekretno.tv/
 https://live-sovsec-ref.cdnvideo.ru/sovsec/sovsec.smil/playlist.m3u8?zoid=sref
-#EXTINF:-1 group-title="Познавательные" tvg-id="tv-brics",TV BRICS
+#EXTINF:-1 group-title="Познавательные" tvg-id="tv-brics" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ch4do9bmhk079s3jqc4g.png",TV BRICS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://brics.bonus-tv.ru/cdn/brics/russian/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://avatars.githubusercontent.com/u/7298815?v=4",Автор плеера DenisMF
@@ -7953,10 +7979,10 @@ http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8
 https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Domashniy.ru@SD" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" group-title="Познавательные",Domashniy (576p)
 http://31.148.5.241/kanal_14/index.m3u8
-#EXTINF:-1 tvg-id="FoodNetworkEMEA.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Познавательные",Food Network EMEA (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
-#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Познавательные",Investigation Discovery Europe (720p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetworkEMEA.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Познавательные",Food Network EMEA (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Познавательные",Investigation Discovery Europe (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 #EXTINF:-1 tvg-id="Istoriya.ru@SD" tvg-logo="https://i.imgur.com/eEjPail.png" group-title="Познавательные",Istoriya (576p)
 https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Ktoestkto.ru@SD" tvg-logo="https://i.imgur.com/PmD17UQ.png" group-title="Познавательные",Kto est kto (576p)
@@ -8223,7 +8249,7 @@ https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=5_
 https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=5mJ4amOBu5lgXQ1T0dnVTw&e=2096159021&scheme=https
 #EXTINF:-1 group-title="Региональные" tvg-id="bolshaya-azia" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-05/44/cb/44cb69bfb036934263314f29e7c8a4a8.jpg?width=200",Большая Азия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
-https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
+https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
 #EXTINF:-1 group-title="Региональные" tvg-id="vsia-ufa" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-15/26/2a/262af2238320997bcd085e3f6dce20cc.jpg?width=200",Вся Уфа
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=SHsz67jATCod_0j-03XtPg&e=2096159044&scheme=https
@@ -8500,7 +8526,7 @@ https://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
 #EXTINF:-1 group-title="Региональные" tvg-id="izvestia" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Известия - НТК (Биробиджан)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
-#EXTINF:-1 group-title="Региональные" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="http://fe-ural.svc.iptv.rt.ru/images/broadcastChannel1550219150031.png",Инфо 24 (Шадринск)
+#EXTINF:-1 group-title="Региональные" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/user/55/49/55493056d27b3a749bcabff6db31c996.jpg?width=200",Инфо 24 (Шадринск)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SHINFO_URAL_KRG/variant.m3u8
 #EXTINF:-1 group-title="Региональные" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="ktv-gorod",КТВ-Город
@@ -8515,7 +8541,7 @@ https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_STAVR_KAVKAZ24/var
 #EXTINF:-1 group-title="Региональные" tvg-id="kavkaz24",Кавказ 24 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
-#EXTINF:-1 group-title="Региональные" tvg-id="no_epg" tvg-logo="https://kamchatka1.tv/wp-content/uploads/2020/11/logo-300x121.png" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Камчатка 1 HD
+#EXTINF:-1 group-title="Региональные" tvg-id="no_epg" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/user/19/4c/194c3c18340046d0970022f5663c136b.jpg?width=200",Камчатка 1 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_KAMCHATKA/variant.m3u8
 #EXTINF:-1 group-title="Региональные" tvg-id="kaskad24" channelId="1912" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Каскад-24
@@ -8580,8 +8606,11 @@ http://s34351.cdn.ngenix.net/hls/CH_R14_OTT_DV_YKT_MAMONT/variant.m3u8
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_MOSKOV24/variant.m3u8
 #EXTINF:-1 group-title="Региональные" tvg-id="moskva-24",Москва 24 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
-https://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21
-#EXTINF:-1 group-title="Региональные" tvg-id="no_epg" shift="3" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="http://fe-ural.svc.iptv.rt.ru/images/broadcastChannel1569901043455.jpg",Муравленко 24
+https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
+#EXTINF:-1 group-title="Региональные" tvg-id="doverie" tvg-logo="https://pic.rtbcdn.ru/user/2026-01-12/10/29/10299cbc7ebe8054fc4eb63ef79b86b4.jpg",Москва. Доверие
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
+https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
+#EXTINF:-1 group-title="Региональные" tvg-id="no_epg" shift="3" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://avatars.mds.yandex.net/i?id=c5810e54f5ab564daee0a159a0d1804c_sr-9181179-images-thumbs&n=13",Муравленко 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_MURAVLENKO_24/variant.m3u8
 #EXTINF:-1 group-title="Региональные" tvg-id="my-i-gorod" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",МиГ ТВ
@@ -8590,7 +8619,7 @@ http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_MIGOR_URAL_KRASN/variant
 #EXTINF:-1 group-title="Региональные" tvg-id="mir-belogoria" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Мир Белогорья
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_BELG_MIR_BLG/variant.m3u8
-#EXTINF:-1 group-title="Региональные" tvg-id="mordovia-24" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="http://fe-vlg.svc.iptv.rt.ru/images/broadcastChannel1553783249761.png",Мордовия 24
+#EXTINF:-1 group-title="Региональные" tvg-id="mordovia-24" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/user/2026-01-14/ba/8f/ba8f37303255ea9d6a91c5f5dda42ef3.jpg?width=200",Мордовия 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-srnk-htlive.cdn.ngenix.net/hls/CH_R02_MORDOVIY24/variant.m3u8
 #EXTINF:-1 group-title="Региональные" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="saxa",НВК (Саха)
@@ -9332,106 +9361,109 @@ https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
 https://5f05e059699ae.streamlock.net/WEB_Vera24/ngrp:Vera24.stream-adaptive/playlist.m3u8
 #EXTINF:-1 tvg-id="ABNBibleMoviesChannel.us@SD" tvg-logo="https://i.imgur.com/NCqZdaL.png" group-title="Религия",ABN Bible Movies Channel (720p)
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="spas" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/bf/51/bf513262303215470fac8c043a8f2008.jpg?width=85",Спас
+#EXTINF:-1 group-title="Разное" tvg-id="spas" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/bf/51/bf513262303215470fac8c043a8f2008.jpg?width=200",Спас
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="spas-pl2" channelId="244" shift="+2" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/bf/51/bf513262303215470fac8c043a8f2008.jpg?width=85",Спас (+2)
+#EXTINF:-1 group-title="Разное" tvg-id="spas-pl2" channelId="244" shift="+2" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/bf/51/bf513262303215470fac8c043a8f2008.jpg?width=200",Спас (+2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS_2/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="spas-pl7" channelId="244" shift="+7" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/bf/51/bf513262303215470fac8c043a8f2008.jpg?width=85",Спас (+7)
+#EXTINF:-1 group-title="Разное" tvg-id="spas-pl7" channelId="244" shift="+7" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://pic.rtbcdn.ru/video/bf/51/bf513262303215470fac8c043a8f2008.jpg?width=200",Спас (+7)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS_7/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="radost-moya" tvg-logo="https://pic.rtbcdn.ru/video/3a/3f/3a3fb9e313311b4e0d941dba6ac87f7a.jpg?width=85",Радость моя
+#EXTINF:-1 group-title="Разное" tvg-id="radost-moya" tvg-logo="https://pic.rtbcdn.ru/video/3a/3f/3a3fb9e313311b4e0d941dba6ac87f7a.jpg?width=200",Радость моя
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="muzsoyuz" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-30/f2/d9/f2d97e301080c1215953f2b571b877e3.jpg?width=85",МузСоюз
+#EXTINF:-1 group-title="Разное" tvg-id="muzsoyuz" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-30/f2/d9/f2d97e301080c1215953f2b571b877e3.jpg?width=200",МузСоюз
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1 group-title="Разное" tvg-id="nadezhda",Надежда
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="soyuz" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-30/ab/fd/abfd635eeeece0b38380f2162c11cb7b.jpg?width=85",Союз
+#EXTINF:-1 group-title="Разное" tvg-id="soyuz" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-30/ab/fd/abfd635eeeece0b38380f2162c11cb7b.jpg?width=200",Союз
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/80b308e455f2aceb498e5dccd58ca050/index.m3u8?s=DsI_BNr8VdQ_MW_YnZhNtg&e=2096188893&scheme=https
+#EXTINF:-1 group-title="Разное" tvg-id="soyuz" tvg-logo="https://pic.rtbcdn.ru/video/2024-10-30/ab/fd/abfd635eeeece0b38380f2162c11cb7b.jpg?width=200",Союз
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
+http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 group-title="Разное" tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/video/2025-03-11/52/03/520345dda423bb762bcab7a9bad78572.jpg?width=200",ТБВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 http://bv.mediacdn.ru/cdn/blagvest/playlist.m3u8
 #EXTINF:-1 group-title="Разное" tvg-id="xuzur-tv",Хузур ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="pervy" channelId="1" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Первый канал
+#EXTINF:-1 group-title="Разное" tvg-id="pervy" channelId="1" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ch4dgcbmhk079s3jp5sg.png",Первый канал
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R03_1TV/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="rossia1" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия 1
+#EXTINF:-1 group-title="Разное" tvg-id="rossia1" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/d21hlj0mifec0fdjhp60.png",Россия 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="rossia1" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия 1 HD
+#EXTINF:-1 group-title="Разное" tvg-id="rossia1" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/d21hlj0mifec0fdjhp60.png",Россия 1 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="ntv" channelId="6" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",НТВ
+#EXTINF:-1 group-title="Разное" tvg-id="ntv" channelId="6" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/d00cmvgmife0rqfd60hg.png",НТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R03_NTV/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="5kanal-ru" channelId="7" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Пятый канал
+#EXTINF:-1 group-title="Разное" tvg-id="5kanal-ru" channelId="7" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/dbveocgmifefesmtivfg.png",Пятый канал
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R02_5TV/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="kultura" channelId="5" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия Культура
+#EXTINF:-1 group-title="Разное" tvg-id="kultura" channelId="5" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/d21hn98mifec0fdjhp9g.png",Россия Культура
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="rossia-24" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия 24
+#EXTINF:-1 group-title="Разное" tvg-id="rossia-24" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/d21hm9gmifec0fdjhp7g.png",Россия 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="karusel" channelId="20" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Карусель
+#EXTINF:-1 group-title="Разное" tvg-id="karusel" channelId="20" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/cidggsbir4ssk120is4g.png",Карусель
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="otr" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ОТР
+#EXTINF:-1 group-title="Разное" tvg-id="otr" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/chm80rbir4ssk120gtr0.png",ОТР
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_OTR/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="tvcentr" channelId="13" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТВ Центр
+#EXTINF:-1 group-title="Разное" tvg-id="tvcentr" channelId="13" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/chmevkbir4ssk120h0cg.png",ТВ Центр
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R04_TVC/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="rentv" channelId="11" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РЕН ТВ
+#EXTINF:-1 group-title="Разное" tvg-id="rentv" channelId="11" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/d00cotgmife0rqfd60l0.png",РЕН ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R02_RENTV/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="spas" channelId="244" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Спас
+#EXTINF:-1 group-title="Разное" tvg-id="spas" channelId="244" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/d00cla8mife0rqfd60g0.png",Спас
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R03_SPAS/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="sts" channelId="12" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",СТС
+#EXTINF:-1 group-title="Разное" tvg-id="sts" channelId="12" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/cqb3gcjir4sqiatbh2n0.png",СТС
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R02_STS/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="domashny" channelId="21" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Домашний
+#EXTINF:-1 group-title="Разное" tvg-id="domashny" channelId="21" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/cj9472bir4ssk120lrug.png",Домашний
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R04_DOMASHNY/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="tv3-ru" channelId="8" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТВ3
+#EXTINF:-1 group-title="Разное" tvg-id="tv3-ru" channelId="8" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/cjopdi3ir4sqiatatfmg.png",ТВ3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_TV3/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="piatnica" channelId="26" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Пятница!
+#EXTINF:-1 group-title="Разное" tvg-id="piatnica" channelId="26" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ch4dgg3mhk079s3jp6j0.png",Пятница!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="zvezda" channelId="17" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Звезда
+#EXTINF:-1 group-title="Разное" tvg-id="zvezda" channelId="17" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/chmcsjrir4ssk120gvmg.png",Звезда
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="mir" channelId="138" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Мир
+#EXTINF:-1 group-title="Разное" tvg-id="mir" channelId="138" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/chljh4jir4ssk120gr40.png",Мир
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R02_MIR/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="tnt" channelId="16" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНТ
+#EXTINF:-1 group-title="Разное" tvg-id="tnt" channelId="16" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/chm8463ir4ssk120gtsg.png",ТНТ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_TNT/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="muztv" channelId="136" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",МУЗ ТВ
+#EXTINF:-1 group-title="Разное" tvg-id="muztv" channelId="136" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/d00cqfgmife0rqfd60n0.png",МУЗ ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R06_MUZTV/variant.m3u8
 #EXTINF:-1 group-title="Разное" tvg-id="chavash-en" channelId="689" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ch4dgsbmhk079s3jp860.png",Чаваш Ен
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_NATIONALTV/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="utv-cheboxary" channelId="1795" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ЮТВ
+#EXTINF:-1 group-title="Разное" tvg-id="utv-cheboxary" channelId="1795" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ch4dhjbmhk079s3jpbi0.png",ЮТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_UTV/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="tnv-planeta" channelId="1485" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНВ-Планета
+#EXTINF:-1 group-title="Разное" tvg-id="tnv" channelId="1485" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ch4djpbmhk079s3jplog.png",ТНВ Татарстан
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R05_TNV/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="che" channelId="22" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Че!
+#EXTINF:-1 group-title="Разное" tvg-id="che" channelId="22" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/ch4di3bmhk079s3jpdsg.png",Че!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R02_PERETZ/variant.m3u8
-#EXTINF:-1 group-title="Разное" tvg-id="yu" channelId="23" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Ю
+#EXTINF:-1 group-title="Разное" tvg-id="yu" channelId="23" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://images.restream-media.net/imo/transform/profile=channelposter176x100/images/cidgc1rir4ssk120irvg.png",Ю
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 YaBrowser/26.10.0.0 Safari/537.36
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R03_U/variant.m3u8
 #EXTINF:-1 tvg-id="ANTENNA70sMovies.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" group-title="Разное",ANTENNA 70s Movies
